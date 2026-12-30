@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+RAIL-FR-01,"Alert dispatch center within 5 seconds of timetable deviation threshold",Critical,UAT-RL-01,Baseline Approved
+RAIL-FR-02,"Prevent conflicting track-segment reservations via atomic locking",Critical,UAT-RL-02,Baseline Approved
